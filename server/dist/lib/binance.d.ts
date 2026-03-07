@@ -1,0 +1,11 @@
+import type { Candle, Ticker24h, OrderBookData, FundingRateData, OpenInterestData, LongShortRatio, TakerVolume, MarkPriceData, OIHistory } from './types';
+export declare function fetchCandles(symbol: string, interval: string, limit?: number, market?: 'spot' | 'futures'): Promise<Candle[]>;
+export declare function fetchTicker24h(symbol: string): Promise<Ticker24h>;
+export declare function fetchOrderBook(symbol: string, limit?: number): Promise<OrderBookData>;
+export declare function fetchFundingRate(symbol: string): Promise<FundingRateData>;
+export declare function fetchOpenInterest(symbol: string): Promise<OpenInterestData>;
+export declare function fetchTopTraderLSRatio(symbol: string): Promise<LongShortRatio[]>;
+export declare function fetchGlobalLSRatio(symbol: string): Promise<LongShortRatio[]>;
+export declare function fetchTakerVolume(symbol: string): Promise<TakerVolume[]>;
+export declare function fetchMarkPrice(symbol: string): Promise<MarkPriceData>;
+export declare function fetchOIHistory(symbol: string): Promise<OIHistory[]>;
